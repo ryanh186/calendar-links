@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Clawdbot//Booking Assistant//EN
+CALSCALE:GREGORIAN
+METHOD:REQUEST
+BEGIN:VEVENT
+UID:clawdbot-20260318T123000-standardhaircut-j3@calendar-links
+DTSTAMP:20260315T190100Z
+SUMMARY:Standard Haircut - Jorge J3 Duarte (Requested)
+DTSTART:20260318T173000Z
+DTEND:20260318T183000Z
+LOCATION:2255 South Michigan Avenue, 1W, Chicago, IL 60616
+URL:https://maps.apple.com/?q=2255%20South%20Michigan%20Avenue%2C%201W%2C%20Chicago%2C%20IL%2060616
+DESCRIPTION:Appointment request submitted via Vagaro. Pending provider acceptance.\n\nApple Maps: https://maps.apple.com/?q=2255%20South%20Michigan%20Avenue%2C%201W%2C%20Chicago%2C%20IL%2060616
+STATUS:TENTATIVE
+BEGIN:VALARM
+TRIGGER:-PT2H
+ACTION:DISPLAY
+DESCRIPTION:Reminder: Standard Haircut - Jorge J3 Duarte
+END:VALARM
+END:VEVENT
+END:VCALENDAR
